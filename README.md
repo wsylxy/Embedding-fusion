@@ -1,5 +1,5 @@
 # Mathematical semantic fusion for MIR
-This code contains the training code of MaRF (Mathematical Reresentative-level Fusion) framework, if you have any questions, you are welcome to contact [Contact Me](suyuan2@illinois.edu)
+This code contains the training code of MaRF (Mathematical Reresentative-level Fusion) framework, if you have any questions, you are welcome to contact [suyuan2@illinois.edu](suyuan2@illinois.edu)
 
 ## Training of formula encoder
 To train the formula encoder
