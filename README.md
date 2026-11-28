@@ -8,8 +8,6 @@ Edit path of training dataset and in ```cfgs/datasets/math_enc_dataset.yaml```, 
 
 (Due to data lost, the preprocessed dataset and checkpoint is not currently available, we are trying to recover it)
 
-Here we provide the formula preprocessing code in ```preprocess/formula_process.py```, which can be used to process MathML formulas, the format of dataset needs to be in contrastive learning data format [QUERY_FORMULA] [POS_FORMULA] [NEG_FORMULA1] [NEG_FORMULA2] [NEG_FORMULA3]
-
 Edit "MODEL.NAME" to be "math_enc_old" in ```cfgs/models/math_enc_dataset.yaml```
 ```
 python train_model.py --cfg cfgs/models/mir_enc.yaml --dataset cfgs/datasets/math_enc_dataset.yaml
